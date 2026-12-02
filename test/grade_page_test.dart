@@ -7,6 +7,9 @@ import 'package:lab02_grade/main.dart';
 // test fail on its own, so these tests also prove that nothing overflows.
 // The group is skipped until Step 5: delete the `skip:` part, then run
 // `flutter test`.
+
+
+
 Future<void> pumpAt(WidgetTester tester, Size size) async {
   tester.view.devicePixelRatio = 1.0;
   tester.view.physicalSize = size; // logical size, because the ratio is 1
@@ -56,6 +59,6 @@ void main() {
       final card = find.ancestor(of: name, matching: find.byType(Card));
       expect(tester.getRect(card).contains(tester.getBottomRight(name)), isTrue);
       expect(tester.takeException(), isNull);
-    });
-  }, skip: 'TODO(Step 5): remove this skip when the layout is finished');
+     }); 
+  }); 
 }
